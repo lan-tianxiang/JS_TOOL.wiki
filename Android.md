@@ -24,7 +24,7 @@ termux-change-repo #在图形界面引导下,直接触摸选择Tsinghua（清华
 ```
 - 2.2输入一键安装脚本
 ```
-wget -q https://gitee.com/highdimen/jd_shell/raw/v3/install_scripts/linux_install_jd.sh -O linux_install_jd.sh && chmod +x linux_install_jd.sh && bash linux_install_jd.sh
+wget -q https://gitee.com/highdimen/js_tool/raw/v3/install_scripts/linux_install_jd.sh -O linux_install_jd.sh && chmod +x linux_install_jd.sh && bash linux_install_jd.sh
 ```
 选择选项3，开始安装即可！！！
 

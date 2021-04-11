@@ -1,1 +1,1 @@
-https://github.com/lan-tianxiang/jd_shell/wiki
+https://github.com/lan-tianxiang/js_tool/wiki
