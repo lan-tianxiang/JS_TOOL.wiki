@@ -13,7 +13,7 @@
 ## 安装流程
 1.输入一键安装脚本
 ```shell
-wget -q https://gitee.com/highdimen/js_tool/raw/v3/install_scripts/docker_install_jd.sh -O docker_install_jd.sh && chmod +x docker_install_jd.sh && bash docker_install_jd.sh
+wget -q https://gitee.com/highdimen/js_tool/raw/Resource/install_scripts/docker_install_jd.sh -O docker_install_jd.sh && chmod +x docker_install_jd.sh && bash docker_install_jd.sh
 ```
 安装完成
 - 如有帮助到你，请点亮 star 。
