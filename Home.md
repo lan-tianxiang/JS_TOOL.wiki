@@ -2,6 +2,8 @@
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=lan-tianxiang&show_icons=true&theme=radical&repo=jd_shell)](https://github.com/lan-tianxiang/js_tool)
 -->
 
+### 新版本加入账号验证机制，请即将使用新版本的用户加QQ群967451175，添加授权
+
 <p align="center">
  <img width="100px" src="https://res.cloudinary.com/anuraghazra/image/upload/v1594908242/logo_ccswme.svg" align="center" alt="GitHub Readme Stats" />
  <h2 align="center">JS SHELL</h2>
@@ -57,6 +59,7 @@
 ### 通知
 - __2021/4/11 9:00 `ALL重要通知`__
 此JD_SHELL正式停止更新，新版本请查看 https://github.com/lan-tianxiang/js_tool ！
+
 
 - __2021/3/30 9:00 `长期`__
 ㅤ有好用的第三方脚本欢迎提交到https://github.com/lan-tianxiang/jd_scripts
