@@ -11,17 +11,17 @@
 
 
 ## 安装流程
-Docker For 通用
+Docker For 通用1-需手动选择部分选项
 ```shell
 wget -q https://gitee.com/highdimen/js_tool/raw/Resource/install_scripts/docker_install_jd.sh -O docker_install_jd.sh && chmod +x docker_install_jd.sh && bash docker_install_jd.sh
 ```
 
 
-Docker For 群晖
+Docker For 通用2-直接输入命令开始安装
 ```shell
 wget -q https://gitee.com/highdimen/js_tool/raw/Resource/install_scripts/Qunhui_docker_install_jd.sh -O docker_install_jd.sh && chmod +x docker_install_jd.sh && bash docker_install_jd.sh
 ```
-Docker For 群晖的教程 由A044制作
+Docker For 群晖  教程由A044制作
 http://nas.jack-office.top:5505/index.php/2021/04/13/jd-docker/
 
 安装完成
